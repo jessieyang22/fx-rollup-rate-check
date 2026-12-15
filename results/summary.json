@@ -1,0 +1,101 @@
+{
+  "window": [
+    "2024-01-01",
+    "2026-11-30"
+  ],
+  "month_ends": 35,
+  "balance_usd": 10000000,
+  "month_end": {
+    "MXN": {
+      "n": 35,
+      "mean_abs_bps": 45.6,
+      "median_abs_bps": 31.1,
+      "p95_abs_bps": 109.6,
+      "max_abs_bps": 281.6,
+      "max_date": "2024-12-31",
+      "share_over_50bps": 0.343,
+      "usd_per_10m_mean": 45569,
+      "usd_per_10m_max": 281650
+    },
+    "MXN_source_only": {
+      "n": 35,
+      "mean_abs_bps": 7.2,
+      "median_abs_bps": 3.9,
+      "p95_abs_bps": 18.5,
+      "max_abs_bps": 33.3,
+      "max_date": "2024-12-31",
+      "share_over_50bps": 0.0,
+      "usd_per_10m_mean": 7165,
+      "usd_per_10m_max": 33320
+    },
+    "BRL": {
+      "n": 35,
+      "mean_abs_bps": 20.7,
+      "median_abs_bps": 15.2,
+      "p95_abs_bps": 59.0,
+      "max_abs_bps": 96.6,
+      "max_date": "2024-11-30",
+      "share_over_50bps": 0.114,
+      "usd_per_10m_mean": 20736,
+      "usd_per_10m_max": 96570
+    },
+    "CLP": {
+      "n": 35,
+      "mean_abs_bps": 43.5,
+      "median_abs_bps": 33.1,
+      "p95_abs_bps": 111.4,
+      "max_abs_bps": 135.6,
+      "max_date": "2024-07-31",
+      "share_over_50bps": 0.257,
+      "usd_per_10m_mean": 43481,
+      "usd_per_10m_max": 135620
+    }
+  },
+  "daily": {
+    "MXN": {
+      "n": 728,
+      "mean_abs_bps": 65.9,
+      "median_abs_bps": 44.8,
+      "p95_abs_bps": 191.3,
+      "max_abs_bps": 473.0,
+      "max_date": "2024-06-10",
+      "share_over_50bps": 0.474,
+      "usd_per_10m_mean": 65928,
+      "usd_per_10m_max": 473000
+    },
+    "MXN_source_only": {
+      "n": 704,
+      "mean_abs_bps": 8.2,
+      "median_abs_bps": 6.0,
+      "p95_abs_bps": 25.0,
+      "max_abs_bps": 85.4,
+      "max_date": "2025-04-09",
+      "share_over_50bps": 0.001,
+      "usd_per_10m_mean": 8187,
+      "usd_per_10m_max": 85370
+    },
+    "BRL": {
+      "n": 729,
+      "mean_abs_bps": 18.9,
+      "median_abs_bps": 13.5,
+      "p95_abs_bps": 57.1,
+      "max_abs_bps": 129.9,
+      "max_date": "2025-12-05",
+      "share_over_50bps": 0.064,
+      "usd_per_10m_mean": 18880,
+      "usd_per_10m_max": 129930
+    },
+    "CLP": {
+      "n": 726,
+      "mean_abs_bps": 54.3,
+      "median_abs_bps": 43.3,
+      "p95_abs_bps": 135.6,
+      "max_abs_bps": 305.0,
+      "max_date": "2026-04-08",
+      "share_over_50bps": 0.437,
+      "usd_per_10m_mean": 54343,
+      "usd_per_10m_max": 305040
+    }
+  },
+  "lag_days_mxn_month_end_mean": 1.49
+}
